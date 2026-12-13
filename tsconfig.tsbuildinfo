@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/db.ts","./src/main.tsx","./src/components/PdfViewer.tsx","./src/components/Workspace.tsx","./src/hooks/useBoards.ts","./src/lib/backup.ts","./src/lib/board.ts","./src/lib/clip.ts","./src/lib/download.ts","./src/lib/exportPdf.ts","./src/lib/geometry.ts","./src/lib/ink.ts"],"version":"5.9.3"}
